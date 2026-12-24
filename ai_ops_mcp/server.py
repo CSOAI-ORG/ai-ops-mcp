@@ -3,7 +3,7 @@
 AI Ops MCP — MEOK AI Labs. System monitoring, maintenance, neural retraining, security hardening."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, subprocess, time, platform
 from datetime import datetime, timezone
